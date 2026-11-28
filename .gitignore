@@ -1,0 +1,5 @@
+# AWS build outputs (AFI IDs and the 11 MB DCP tarball stay local)
+build/out/afi_ids.json
+build/out/*.tar
+*.o
+*.elf
